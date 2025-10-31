@@ -1,0 +1,158 @@
+/*{
+    margin: 0;
+    padding: 0;
+}
+/*html, body{
+    height: 100%;
+}
+html{
+    height: 100%;
+}
+body{
+    height: inherit;/*followed by it's parent
+}*/
+/*.parent{
+    background: #574b90;
+    color: white;
+    width: 24%;
+    margin: 1%;
+    padding: 2%;
+    border: 8px solid tomato;
+    float: left;
+    /*height: 100%;/*followed by it's parent,
+    for default value- height:initial 
+}
+
+h1{
+    margin-bottom: 20px;
+    direction: ltr;
+    unicode-bidi: bidi-override;
+    text-shadow: 0px 5px 3px #ddd;
+}
+h2{
+    margin: 10px;
+}
+p{
+    margin-bottom: 20px;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+.one{
+    text-align-last: left;
+}
+.baseline{
+    vertical-align: baseline;
+
+}
+.text_top{
+    vertical-align: text-top;
+}
+.text_bottom{
+    vertical-align: text-bottom;
+}
+.sub{
+    vertical-align: sub;
+}
+.sup{
+    vertical-align: super;
+}
+a{
+    text-decoration: none;
+    text-decoration: line-through;
+    text-decoration: overline underline;
+}
+.indent{
+    text-align:left;
+    text-transform: capitalize;
+    text-indent: 50px;
+    letter-spacing: 2px;
+    font-size: 14px;
+    line-height: 18px;   
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+a:visited{
+    color: brown;
+}
+a:hover{
+    color: aqua;
+}
+a:active{
+    color: blueviolet;
+}
+a:focus{
+    color: orange;
+    font-weight: bold;
+}*/
+/* flatuicolors.com*/
+/* table, th, td{
+    border: 1px solid tomato;
+    padding: 10px 20px;
+    border-collapse: collapse;
+}
+table{
+    width: 100%;
+}
+th{
+    background: #e67e22;
+    border: 1px solid #f1c40f;
+    padding: 20px 10px;
+    text-align: left;
+    color: white;
+}
+td{
+    background: #c0392b;
+    border: 1px solid #f1c40f;
+    color: white;
+    vertical-align: text-top;
+}
+div{
+    width: 450px;
+    overflow: hidden;
+    overflow-x: auto;
+} */
+body{
+    margin: 0;
+}
+div{
+    background: aqua;
+    width: 400px;
+    height: 400px;
+    margin: 0;
+}
+.main{
+    position: relative;
+    top: 50px;
+    left: 50px;
+    
+}
+.child{
+       background: pink;
+       width: 50px;
+       height: 50px;
+       position: absolute;
+       top: 50%;
+       margin-top: -25px;
+       left: 50%;
+       margin-left: -25px;
+}
+.sec{
+    background: burlywood;
+    width: 100px;
+    height: 100px;
+    right: 10px;
+    bottom: 10px;
+    position: fixed;
+}
+.stk{
+    background: gold;
+    width: 100px;
+    height: 100px;
+    position: sticky;
+    top: 0;
+    right: 0;
+
+}

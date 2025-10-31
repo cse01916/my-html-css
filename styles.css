@@ -1,0 +1,40 @@
+body
+    {
+        background-color: white;
+    }
+h1
+    {
+        color: black;
+        font-family: times new 'Times New Roman', Times, serif;
+        font-size: 350%;
+        border: 0px solid white;
+        padding: 0px;
+    }
+h2
+    {
+        color: black;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 150%;
+        border: 0px solid white;
+        padding: 20px;
+    }
+h3
+    {
+        color: black;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 150%;
+        border: 0px solid white;
+        padding: 0px;
+    }
+p
+    {
+        color: black;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        font-size: 115%;
+        border: 0px solid white;
+        padding: 0px;
+    }
+a
+    {
+        text-decoration: none;
+    }
